@@ -1,0 +1,43 @@
+.airdropProgress {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+  
+  .airdropProgressInfo {
+    font-size: 14px;
+    color: #ffffff; /* White text */
+  }
+  
+  .greenColor {
+    color: #54ffbd; /* Green text */
+  }
+  
+  .airdropProgressBar {
+    background-color: #333; /* Dark gray background */
+    border-radius: 8px;
+    position: relative;
+    height: 12px;
+    width: 100%;
+  }
+  
+  .airdropProgressBarLine {
+    background-color: #54ffbd; /* Green progress bar */
+    height: 100%;
+    width: var(--progress);
+    border-radius: 8px;
+  }
+  
+  .airdropProgressBarInner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  
+  .airdropProgressBarValue {
+    font-size: 10px;
+    color: #ffffff; /* White text */
+  }
+  

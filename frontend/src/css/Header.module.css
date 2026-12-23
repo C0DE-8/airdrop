@@ -1,0 +1,585 @@
+/* General Header Styling */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative; /* Makes the header stay at the top */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000; /* Ensures it stays above other content */
+  padding: 20px 30px; /* Makes the header bigger */
+  color: white;
+  background: transparent; /* Removes background color */
+  box-shadow: none; /* Removes shadow for a floating effect */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* Adds a subtle bottom border */
+}
+
+
+/* Logo Section */
+.logoSection {
+  display: flex;
+  align-items: center;
+}
+
+.menuToggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.8rem; /* Slightly larger for better visibility */
+  cursor: pointer;
+}
+
+.brand .logo {
+  font-weight: bold;
+  margin-left: 10px;
+  font-size: 1.5rem; /* Larger logo text */
+}
+
+/* Navigation Links */
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 50px; /* Increase spacing between links */
+}
+
+.dropdownTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Increase gap between icon and text */
+  cursor: pointer;
+}
+.dropdownTitle img{
+  width: 17px;
+}
+.navItem {
+  cursor: pointer;
+  font-size: 1.1rem; /* Slightly larger text for better readability */
+}
+
+.submitButton {
+  background: #e9be5c;
+  color: black;
+  font-weight: bold;
+  padding: 10px 15px; /* Bigger button for better emphasis */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+
+/* User Actions */
+.userActions {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Increase spacing between icons */
+}
+
+.icon {
+  font-size: 2rem; /* Larger icons */
+  cursor: pointer;
+}
+
+.signIn {
+  background: #e9be5c;
+  color: black;
+  font-weight: bold;
+  padding: 10px 15px; /* Bigger button */
+  border: none;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Slightly larger gap between icon and text */
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* Header.module.css */
+
+/* Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContent {
+  background: #151515; /* Dark modal background */
+  border-radius: 20px;
+  color: white;
+  padding: 30px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+}
+
+.modalContent h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.modalContent .options {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.modalOption {
+  background: #242424; /* Slightly lighter than modal background */
+  border-radius: 12px;
+  width: 300px;
+  padding: 0.6rem 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+font-size: 1rem;
+  align-items: center;
+  gap:0.4rem;
+  color: white;
+}
+.modalOption .meTit{
+  font-weight: bold;
+  padding: 0 0.4rem;
+  font-size: 1.3rem;
+}
+.modalOption img {
+  width: 80px;
+  height: 80px;
+}
+.dura{
+  font-size: 0.8rem;
+  margin-top: 0.4rem;
+}
+.modalOption:hover {
+  background: #323232; /* Hover effect for modal options */
+  cursor: pointer;
+}
+
+.modalCloseButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* Dropdown Menu Styles */
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #151515;
+  color: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  display: none; /* Initially hidden */
+  padding: 10px 0;
+  min-width: 200px;
+}
+
+.dropdownMenu.show {
+  display: block; /* Show on click */
+}
+
+.dropdownMenu a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.dropdownMenu a:hover {
+  background-color: #242424;
+  border-radius: 5px;
+}
+
+/* Adjustments for Header */
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navLinks {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.navItem {
+  cursor: pointer;
+  position: relative;
+}
+
+.userActions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.icon {
+  font-size: 1.5rem;
+  color: white;
+  cursor: pointer;
+}
+/* Discover Dropdown */
+.discoverDropdown {
+  position: relative;
+}
+
+.discoverTrigger {
+  display: flex;
+  align-items: center;
+  gap:0.4rem;
+  cursor: pointer;
+}
+.discoverTrigger img{
+  width: 17px;
+}
+.bz{
+  display: flex;
+  align-items: center;
+  gap:1rem;
+}
+.discoverMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #1e1e1e;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  min-width: 150px;
+}
+
+.menuItem {
+  display: block;
+  color: #ffffff;
+  padding: 8px 12px;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #ccc;
+  border-top: 5px solid #e9be5c;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+/* Sidebar Styles */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -100%; /* Hidden by default */
+  width: 250px;
+  height: 100%;
+  background: #151515;
+  color: white;
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  transition: right 0.3s ease-in-out;
+  padding: 20px;
+}
+
+.sidebarOpen {
+  right: 0; /* Slide in from the right */
+}
+
+.closeSidebarButton {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  cursor: pointer;
+}
+
+.sidebarContent {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+
+
+/* Sidebar Styles */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100%;
+  background-color: black;
+  transition: right 0.3s ease-in-out;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sidebar.open {
+  right: 0;
+}
+
+.sidebarContent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.closeSidebar {
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.icon {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+
+/* Header Styles for Mobile */
+.header .menuToggle {
+  display: block;
+}
+
+.header .userActions {
+  display: none;
+}
+
+/* Add these styles for the sidebar */
+
+.sidebarToggleRight {
+  display: none;
+}
+
+.menuToggleRight {
+  font-size: 1.5rem;
+  background: transparent;
+  border: none;
+  color: white;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -250px; /* Start hidden off the screen */
+  width: 250px;
+  height: 100%;
+  background-color: #333;
+  color: white;
+  transition: right 0.3s ease;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.sidebar.open {
+  right: 0; /* Slide in when active */
+}
+
+.sidebarContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.closeSidebar {
+  font-size: 1.5rem;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.icon {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.signIn button {
+  padding: 10px;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.sidebarToggleRight {
+  display: block;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 1001;
+}
+.socialLinks {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.socialLinks a {
+  font-size: 24px;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.socialLinks a:hover {
+  color: #e9be5c; /* Twitter blue color */
+}
+
+.socialLinks a:nth-child(2):hover {
+  color: #e9be5c; /* Discord blue color */
+}
+
+.sidebarContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 10px;
+}
+
+.closeSidebar {
+  font-size: 30px;
+  color: #fff;
+  cursor: pointer;
+  align-self: flex-end; /* Align the close button to the right */
+}
+
+.authSection {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.socialLinksSection {
+  margin-top: auto; /* Push social links to the bottom */
+  padding: 20px 0;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.socialLinks a {
+  font-size: 24px;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navLinks {
+    display: none;
+  }
+
+  .menuToggle {
+    display: block;
+  }
+}
+/* Responsive Design for Modal */
+@media (max-width: 768px) {
+  .modalContent {
+    width: 95%; /* Reduce width for smaller screens */
+    padding: 15px; /* Adjust padding */
+  }
+
+  .options {
+    flex-direction: column; /* Stack options vertically */
+    gap: 15px; /* Reduce gap between options */
+  }
+
+  .modalOption {
+    width: 100%; /* Make options take full width */
+    max-width: none; /* Remove max-width to avoid constraints */
+  }
+}
+
+@media (max-width: 480px) {
+  .modalContent {
+    padding: 10px; /* Further adjust padding for extra-small screens */
+    font-size: 0.9rem; /* Scale down text slightly */
+  }
+
+  .modalOption {
+    padding: 10px; /* Adjust padding inside option boxes */
+    font-size: 0.85rem; /* Reduce font size for better fit */
+  }
+
+  .modalCloseButton {
+    top: 8px;
+    right: 10px; /* Adjust close button position */
+    font-size: 18px; /* Scale down button size */
+  }
+}
+/* Hide the sidebar toggle on desktop */
+@media (min-width: 1024px) {
+  .sidebarToggleRight {
+    display: none; /* Hide the sidebar toggle button on desktop */
+  }
+
+  /* Display user actions directly on the desktop */
+  .sidebar {
+    display: none; /* Hide the sidebar on desktop */
+  }
+
+  .userActionsDesktop {
+    display: flex;
+    align-items: center;
+    gap:0.7rem;
+    justify-content: flex-end;
+  }
+}
+
+/* Sidebar toggle visible on mobile */
+@media (max-width: 1024px) {
+  .sidebarToggleRight {
+    display: block;
+  }
+
+  .userActionsDesktop {
+    display: none; /* Hide user actions on mobile */
+  }
+}

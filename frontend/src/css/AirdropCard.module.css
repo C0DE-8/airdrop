@@ -1,0 +1,189 @@
+/* Main Card */
+
+/* Main Page Container */
+:root {
+    --font: "Gotham", sans-serif;
+    --font-title: "Orbitron", sans-serif;
+    --bg-color: #0c0c0c;
+    --font-color: #fff;
+    --primary: #957aff;
+    --black: #141414;
+    --black-secondary: #323232;
+    --white: #fff;
+    --green: #32cc86;
+    --red: #e31818;
+    --grey: #c0bdcb;
+    --grey-secondary: #4f4f4f;
+    --yellow: #e9be5c;
+    --blue: #1682fe;
+}
+body {
+    display: flex
+;
+    flex-direction: column;
+    min-height: 100vh;
+    font-size: 16px;
+    line-height: 1.25;
+    font-family: var(--font);
+    font-weight: 400;
+    color: var(--font-color);
+     background: var(--bg-color) url(/frontend/src/assets/images/bg.png) no-repeat top center; 
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+.airdropCard {
+    display: block;
+    background-color: #141414;
+    color: white;
+    border-radius: 12px;
+    width: 340px;
+    padding: 1.5rem;
+    position: relative;
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0, 255, 204, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .airdropCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 12px rgba(0, 255, 204, 0.5);
+  }
+  
+  /* Logo */
+  .logo {
+    position: absolute;
+    top: -15px;
+    left: -15px;
+    background-color: #0f151e;
+    border-radius: 50%;
+    padding: 8px;
+    box-shadow: 0 0 8px rgba(0, 255, 204, 0.5);
+  }
+  
+  .logoImg {
+    width: 60px;
+    height: 60px;
+  }
+  
+  /* Labels */
+  .labelNew {
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    background-color: #ff00ff;
+    color: white;
+    padding: 4px 8px;
+    font-size: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  .tierPromo {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: #fbbf24;
+    color: black;
+    padding: 4px 8px;
+    font-size: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  /* Header */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  
+  .title {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #00ffcc;
+  }
+  
+  .statusConfirmed {
+    color: #4caf50;
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  
+  /* Progress */
+  .progress {
+    margin: 1rem 0;
+  }
+  
+  .progressInfo {
+    font-size: 0.9rem;
+    color: #ddd;
+  }
+  
+  .progressBar {
+    background-color: #333;
+    border-radius: 10px;
+    height: 12px;
+    width: 100%;
+    position: relative;
+    margin-top: 8px;
+  }
+  
+  .progressFill {
+    background: linear-gradient(90deg, #00ffcc, #4caf50);
+    height: 100%;
+    border-radius: 10px;
+  }
+  
+  .progressValue {
+    position: absolute;
+    top: -1.5rem;
+    right: 0;
+    font-size: 0.8rem;
+    color: #00ffcc;
+  }
+  
+  /* Card Body */
+  .body {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+  }
+  
+  .column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .column li {
+    margin-bottom: 0.7rem;
+  }
+  
+  .column h4 {
+    font-size: 0.85rem;
+    color: #aaa;
+    margin-bottom: 0.2rem;
+  }
+  
+  .column div {
+    font-size: 0.9rem;
+    color: #ddd;
+  }
+  
+  .unknown {
+    color: #777;
+  }
+  
+  .chain {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  .statusGrey {
+    color: #bbb;
+  }
+  

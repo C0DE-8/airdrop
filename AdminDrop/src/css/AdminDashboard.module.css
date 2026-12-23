@@ -1,0 +1,67 @@
+/* Admin Dashboard Styles */
+.dashboard {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #0d0d0d, #292929);
+    min-height: 100vh;
+  }
+  
+  .title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #f8f8f8;
+    margin-bottom: 30px;
+  }
+  
+  /* Card Container */
+  .cardContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  /* Card Styling - Glassmorphism Effect */
+  .card {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 20px;
+    width: 280px;
+    height: 160px;
+    text-decoration: none;
+    color: #f1f1f1;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  }
+  
+  /* Hover Effect */
+  .card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 40px rgba(255, 255, 255, 0.25);
+  }
+  
+  /* Card Title */
+  .cardTitle {
+    font-size: 22px;
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: #ffffff;
+  }
+  
+  /* Card Description */
+  .cardDescription {
+    font-size: 15px;
+    font-weight: 500;
+    text-align: center;
+    opacity: 0.95;
+    color: #e0e0e0;
+  }

@@ -1,0 +1,582 @@
+
+:root {
+  --bg-color: #0c0c0c; 
+}
+
+
+body {
+  background: 
+    var(--bg-color) url('../assets/images/bg.png') no-repeat top center;
+  background-size: cover; /* Ensures the image stretches proportionally */
+  margin: 0;
+  font-weight: 400;
+    color: var(--font-color);
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    -webkit-font-smoothing: antialiased;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.container {
+  margin-top: 5rem; /* Adjust based on header height */
+  display: flex;
+ gap: 2.5rem;
+  min-height: 100vh;
+  color: white;
+}
+
+/* Sidebar styling */
+.sidebar {
+  width: 20%;
+  color: white;
+  padding: 20px;
+  overflow-y: auto;
+  transform: translateX(0);
+  transition: transform 0.3s ease-in-out;
+}
+
+.sidebar.hidden {
+  transform: translateX(-100%);
+}
+
+.sidebarHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.filters {
+  margin-top: 20px;
+}
+
+.filterGroup {
+  margin-bottom: 15px;
+}
+
+.filterGroup label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.filterGroup select,
+.filterGroup input[type="range"] {
+  width: 100%;
+  padding: 10px;
+  background-color: #2a2a2a;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 4px;
+}
+
+.resetButton {
+  background-color: red;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 4px;
+  width: 100%;
+  transition: background-color 0.2s ease-in-out;
+}
+
+
+/* Main content */
+.mainContent {
+  width: 74%;
+  padding: 20px;
+  transition: margin-left 0.3s ease-in-out;
+}
+
+.sidebar.hidden + .mainContent {
+  margin-left: 0;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+
+.searchBar::placeholder {
+  color: #aaa;
+}
+
+.watchlistButton,
+.toggleViewButton {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.watchlistButton {
+  margin-right: 10px;
+}
+
+.watchlistButton:hover,
+.toggleViewButton:hover {
+  background-color: #0056b3;
+}
+.wrapBtn{
+  display: flex;
+  align-items: center;
+  margin: 0.6rem 0rem;
+  gap:0.4rem
+}
+/* Table for List View */
+.airdropsTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+.searchBar {
+
+  display: flex;
+  gap:0.4rem;
+  max-width: 250px;
+  width: 100%;
+}
+
+.searchBar input {
+  width: 100%;
+  padding: 15px 12px;
+  border: 1px solid #444;
+  border-radius: 20px;
+  background: #222;
+  color: #fff;
+  font-size: 12px;
+}
+.searchBar button{
+  background-color: #e9be5c;
+  padding: 0.1rem 0.7rem;
+  border: none;
+  border-radius: 0.4rem;
+}
+.searchBar input::placeholder {
+  color: #777;
+}
+.airdropsTable th,
+.airdropsTable td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #444;
+}
+
+.airdropsTable th {
+  background-color: #2a2a2a;
+  color: white;
+}
+
+.airdropsTable tr:nth-child(even) {
+  background-color: #1a1a1a;
+}
+
+/* Grid View */
+.gridView {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 20px;
+  color: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.pagination button {
+  background: linear-gradient(180deg, rgba(233, 190, 92, 0.8), rgba(233, 190, 92, 0.6));
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pagination button:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 4px 8px rgba(233, 190, 92, 0.5);
+}
+
+.pagination .active {
+  background: #e9be5c;
+  color: #1e1e2e;
+  box-shadow: 0px 4px 10px rgba(233, 190, 92, 0.8);
+  transform: scale(1.1);
+}
+
+.pagination button:disabled {
+  background: rgba(233, 190, 92, 0.3);
+  color: rgba(255, 255, 255, 0.5);
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    width:34%;
+    z-index: 20;
+    background-color: #555;
+    transform: translateX(-100%);
+  }
+
+  .sidebar.visible {
+    transform: translateX(0);
+  }
+
+  .mainContent {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .searchBar {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .pagination {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .gridView {
+    grid-template-columns: 1fr;
+  }
+  .container {
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 768px) {
+  /* Adjust Sidebar */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%; /* Full height */
+    width: 70%; /* Width for the sliding sidebar */
+    background-color: #1a1a1a; /* Dark background */
+    color: white;
+    z-index: 1000; /* Ensure it stays on top */
+    overflow-y: auto; /* Allow scrolling if content is long */
+    transform: translateX(-100%); /* Initially hidden */
+    transition: transform 0.3s ease-in-out; /* Smooth slide-in animation */
+  }
+
+  .sidebar.visible {
+    transform: translateX(0); /* Slide in when visible */
+  }
+
+  /* Hide main content while the sidebar is open */
+  .sidebar.visible ~ .mainContent {
+    pointer-events: none; /* Disable interactions with the main content */
+    opacity: 0.3; /* Dim the main content for focus on the sidebar */
+  }
+
+  /* Adjust Toggle Button */
+  .toggleButton {
+    display: block; /* Make the toggle button visible on mobile */
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+
+  .toggleButton:hover {
+    background-color: #0056b3;
+  }
+
+  /* Adjust Main Content */
+  .mainContent {
+    margin-left: 0; /* Reset margin */
+    padding: 15px; /* Adjust padding */
+    transition: opacity 0.3s ease-in-out; /* Smooth dimming effect */
+  }
+
+  /* Grid View Adjustments */
+  .gridView {
+    grid-template-columns: 1fr; /* Single column grid for mobile */
+    gap: 10px;
+  }
+
+  /* Search Bar */
+  .searchBar {
+    width: 100%; /* Full width */
+    margin-top: 10px; /* Add some spacing */
+  }
+
+  /* Pagination Adjustments */
+  .pagination {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+/* MyCard.module.css */
+.gridView .cardz {
+  /* From https://css.glass */
+background: rgba(119, 114, 114, 0.13);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(4.3px);
+-webkit-backdrop-filter: blur(4.3px);
+border: 1px solid rgba(119, 114, 114, 0.52);
+  border-radius: 28px;
+  color: #ffffff; /* White text */
+  font-family: "Arial", sans-serif;
+  width: 320px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.gridView .cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gridView .cardImg {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.gridView .cardTop .con {
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+}
+
+.gridView .cardName {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.gridView .cardCat {
+  font-size: 13px;
+  width: fit-content;
+  color: #54ffbd; /* Green text for "Confirmed" */
+  background: rgba(84, 255, 189, 0.1); /* Transparent green background */
+  padding: 5px 8px;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+
+.gridView .cardTier {
+  color: #54ffbd; /* Green text for "Confirmed" */
+  background: rgba(84, 255, 189, 0.1); /* Transparent green background */
+  font-size: 1rem;
+  font-weight: bolder;
+  padding: 11px 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.gridView .cardMid {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.gridView .cardPro {
+  width: 100%;
+}
+
+.gridView .cardPro p {
+  font-size: 0.9rem;
+  color: white; /* Light gray text */
+  margin-bottom: 5px;
+}
+
+.gridView .cardPro progress {
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(96deg, hsla(0, 0%, 84%, .3), hsla(0, 0%, 75%, .06));
+  box-shadow: inset 0 3px 3px 0 hsla(0, 0%, 100%, .15), inset 0 0 43px 0 hsla(0, 0%, 100%, .05);
+  border: none;
+  border-radius: 3px;
+}
+
+.gridView .cardBtm {
+  display: flex;
+  gap: 1.4rem;
+  border-top: 1px solid #444; /* Light gray divider */
+  padding-top: 10px;
+}
+
+.gridView .cardBorder {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  gap: 0.6rem;
+  width: 60%;
+  box-shadow: 2px 23px 45px 0 rgba(0, 0, 0, .05);
+  border-radius: 18px;
+  padding: 8px 14px;
+  border-radius: 0.3rem;
+}
+
+.gridView .cardFund, .gridView .cardWen, .gridView .cardDesc {
+  display: flex;
+  gap: 0.13rem;
+  flex-direction: column;
+}
+
+.gridView .cardDesc button {
+  background: #575656;
+  color: #ffffff; /* White text */
+  width: fit-content;
+  padding: 5px 7px;
+  font-size: 0.8rem;
+  border: none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+}
+
+.gridView .cardDesc button:hover {
+  background: #5e5d8e; /* Purple background on hover */
+}
+
+.gridView .cardOther {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  gap: 0.6rem;
+}
+
+.gridView .cardDn {
+  display: flex;
+  gap: 0.13rem;
+  flex-direction: column;
+}
+
+
+
+/* Table for List View */
+.airdropsTable {
+ 
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.airdropsTable th,
+.airdropsTable td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #444;
+}
+
+.airdropsTable th {
+  background-color: #2a2a2a;
+  color: white;
+}
+
+.airdropsTable tr:nth-child(even) {
+  background-color: #1a1a1a;
+}
+
+/* Responsive Design for Table */
+@media screen and (max-width: 768px) {
+  .airdropsTable {
+    display: block; /* Turn the table into a block element */
+    overflow-x: auto; /* Allow horizontal scrolling */
+    -webkit-overflow-scrolling: touch; /* Enable smooth scrolling on mobile */
+  }
+
+  .airdropsTable th,
+  .airdropsTable td {
+    white-space: nowrap; /* Prevent content from wrapping */
+  }
+
+  .airdropsTable th,
+  .airdropsTable td {
+    padding: 8px; /* Reduce padding for mobile */
+  }
+
+  .airdropsTable th {
+    font-size: 1.1rem; /* Slightly smaller text size */
+  }
+
+  .airdropsTable td {
+    font-size: 0.8rem; /* Slightly smaller text size */
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+ .mainContent{
+  width: 98%;
+ }
+  .gridView .cardz {
+    width: 100%; /* Make the card take full width on smaller screens */
+    padding: 15px; /* Adjust padding */
+    border-radius: 12px; /* Adjust border-radius */
+  }
+}
+
+@media (max-width: 480px) {
+  .gridView .cardz {
+    width: 100%; /* Full width on very small screens */
+    padding: 10px; /* Smaller padding */
+    border-radius: 10px; /* Even smaller border-radius */
+  }
+}

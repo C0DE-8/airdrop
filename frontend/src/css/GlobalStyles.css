@@ -1,0 +1,15 @@
+:root {
+    --bg-color: #d41e1e;
+  }
+  
+  body {
+    background: 
+      linear-gradient(180deg, rgba(241, 239, 239, 0.9) 0%, rgb(221, 10, 10) 100%), 
+      var(--bg-color) url('../assets/images/bg.png') no-repeat top center;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+  }
+  
